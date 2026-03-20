@@ -173,16 +173,18 @@ http://localhost:3000
 * Validation improvements
 
 ---
+## 💡 What I Learned
 
-## 👩‍💻 Author
+- How to build REST APIs using FastAPI  
+- How to connect React frontend with backend using Axios  
+- How to integrate PostgreSQL with SQLAlchemy  
+- Debugging real-world issues like CORS, DB connection, and API errors  
 
-**Meghana Gowda**
+ ## ⚠️ Challenges Faced
 
----
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
+- Faced issues with PostgreSQL connection and database setup  
+- Debugged API errors like 500 Internal Server Error  
+- Learned how to properly structure backend and frontend integration  
 
 ````
 
